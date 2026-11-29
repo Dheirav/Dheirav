@@ -16,7 +16,8 @@
     "ConwayClock": "Conway",
     "ThirstTrap": "ThirstTrap",
     "convertkit": "Convertkit",
-    "NashForge-core": "NashForgeC"
+    "NashForge-core": "NashForgeC",
+    "flightwall": "Flightwall"
   },
   "dex": [
     {
@@ -270,6 +271,17 @@
       "lang": "Python",
       "since": "2026",
       "verified": false
+    },
+    {
+      "no": "No.020",
+      "repo": "flightwall",
+      "tags": [],
+      "desc": "",
+      "foot": "",
+      "sprite": 0,
+      "lang": "C",
+      "since": "2026",
+      "verified": false
     }
   ],
   "party": [
@@ -292,18 +304,19 @@
     "ConwayClock",
     "ThirstTrap",
     "convertkit",
-    "NashForge-core"
+    "NashForge-core",
+    "flightwall"
   ],
   "retired": [
     "NashForge",
     "hybrid-image-forensics-cfr"
   ],
   "counts": {
-    "repos": 18,
+    "repos": 19,
     "verified": 4,
-    "entries": 18,
+    "entries": 19,
     "cards": 16,
     "party": 5,
-    "archive": 13
+    "archive": 14
   }
 }

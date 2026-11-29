@@ -1,26 +1,30 @@
 {
-  "total_mb": 13,
+  "total_mb": 17,
   "languages": 16,
   "rows": [
     [
       "Python",
-      44
+      34
+    ],
+    [
+      "C",
+      24
     ],
     [
       "Kotlin",
-      18
+      14
     ],
     [
       "TeX",
-      11
+      9
     ],
     [
       "C++",
-      9
+      7
     ],
     [
       "JavaScript",
-      9
+      7
     ],
     [
       "HTML",
@@ -28,7 +32,7 @@
     ],
     [
       "Other",
-      6
+      2
     ]
   ]
 }
