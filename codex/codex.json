@@ -148,8 +148,8 @@
       "sprite": 9,
       "lang": "Python",
       "since": "2025",
-      "verified": false,
-      "checked": "2026-11-29T13:51:21+00:00"
+      "verified": true,
+      "checked": "2026-11-29T14:14:45+00:00"
     },
     {
       "no": "No.010",
@@ -323,7 +323,7 @@
   "retired": [],
   "counts": {
     "repos": 19,
-    "verified": 6,
+    "verified": 7,
     "entries": 19,
     "cards": 19,
     "party": 6,
