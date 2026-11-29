@@ -14,7 +14,9 @@
     "SaleSnipe": "SaleSnipe",
     "BrassBot": "BrassBot",
     "ConwayClock": "Conway",
-    "ThirstTrap": "ThirstTrap"
+    "ThirstTrap": "ThirstTrap",
+    "convertkit": "Convertkit",
+    "flightwall": "Flightwall"
   },
   "dex": [
     {
@@ -24,13 +26,13 @@
         "SEARCH",
         "ENGINE"
       ],
-      "desc": "A UCI chess engine written from scratch. Alpha-beta, lock-free transposition table, Lazy SMP, null-move and late-move pruning. Heuristics are gated on self-play; losers stay logged.",
+      "desc": "A UCI chess engine from scratch: alpha-beta, lock-free table, Lazy SMP, pruning. Heuristics are gated on self-play and the losers stay logged. It also reviews games Chess.com style.",
       "foot": "LICHESS 2200+ RAPID - VERIFIED",
       "sprite": 1,
       "lang": "C++",
       "since": "2025",
       "verified": true,
-      "checked": "2026-09-22T15:48:40+00:00"
+      "checked": "2026-11-29T13:51:21+00:00"
     },
     {
       "no": "No.002",
@@ -48,18 +50,18 @@
     },
     {
       "no": "No.003",
-      "repo": "NashForge",
+      "repo": "NashForge-core",
       "tags": [
         "SOLVER",
         "RESEARCH"
       ],
-      "desc": "An MCCFR solver for heads-up no-limit Hold'em with a C++ core. Its bot won Chipzen season 6, 4-1 as top seed and 3-0 in the playoffs. An earlier pipeline's results were withdrawn.",
-      "foot": "CHIPZEN SEASON 6 CHAMPION - 4-1 RR, 3-0 KO",
+      "desc": "A C++ MCCFR solver for heads-up no-limit Hold'em. Its arena bot won Chipzen seasons 6 to 9 but lost to Slumbot. Only the solver is public, so the wins are a record, not rebuildable.",
+      "foot": "KUHN -1/18 AND LEDUC EXPLOITABILITY TESTED",
       "sprite": 3,
       "lang": "Python",
       "since": "2026",
       "verified": true,
-      "checked": "2026-09-27T13:51:06+00:00"
+      "checked": "2026-11-29T13:51:21+00:00"
     },
     {
       "no": "No.004",
@@ -74,7 +76,7 @@
       "lang": "Python",
       "since": "2026",
       "verified": true,
-      "checked": "2026-09-22T15:48:40+00:00"
+      "checked": "2026-11-29T13:51:21+00:00"
     },
     {
       "no": "No.005",
@@ -83,12 +85,13 @@
         "OFFLINE",
         "MOBILE"
       ],
-      "desc": "An Android cycle tracker with no INTERNET permission, and there never will be one. Predicts a window instead of inventing a single date.",
-      "foot": "OFFLINE - NO ACCOUNT - NO TELEMETRY",
+      "desc": "An Android cycle tracker with no INTERNET permission, and a CI check on the built APK keeps it that way. Predicts a window, not a date. Ring view, patterns, widgets, spreadsheet export.",
+      "foot": "NO INTERNET PERMISSION - CI CHECKED",
       "sprite": 5,
       "lang": "Kotlin",
       "since": "2026",
-      "verified": false
+      "verified": true,
+      "checked": "2026-11-29T13:51:21+00:00"
     },
     {
       "no": "No.006",
@@ -111,13 +114,13 @@
         "LLM",
         "TOOLS"
       ],
-      "desc": "A ReAct agent over an Obsidian vault: it classifies the request, retrieves matching notes, then chains tools. It can also write a new skill, compile-test it and register it for next time.",
+      "desc": "A ReAct agent over an Obsidian vault: it classifies the request, searches notes, then chains tools, and can write, compile-test and register new skills. Runs on WSL2 with Ollama.",
       "foot": "OLLAMA - REACT LOOP - SELF-WRITTEN SKILLS",
       "sprite": 8,
       "lang": "Python",
       "since": "2026",
       "verified": false,
-      "checked": "2026-09-04T17:47:34+00:00"
+      "checked": "2026-11-29T13:51:21+00:00"
     },
     {
       "no": "No.008",
@@ -140,12 +143,13 @@
         "SPEECH",
         "TOOLS"
       ],
-      "desc": "Transcribes audio and video with a local Whisper model, from a CLI or a Streamlit page. It also runs live on system audio, routed through a PulseAudio monitor, in three-second chunks.",
-      "foot": "3-SECOND CHUNKS - 1-2S LATENCY ON TINY",
+      "desc": "Local Whisper transcription of audio and video, from a CLI or Streamlit page, with a live mode that cuts at speech pauses. A meeting-memory prototype now builds on it, with mixed results.",
+      "foot": "3.1% WER (SMALL) ON LIBRISPEECH CLEAN",
       "sprite": 9,
       "lang": "Python",
       "since": "2025",
-      "verified": false
+      "verified": false,
+      "checked": "2026-11-29T13:51:21+00:00"
     },
     {
       "no": "No.010",
@@ -213,12 +217,13 @@
         "RESEARCH",
         "FAIRNESS"
       ],
-      "desc": "Reproduces a fairness-constraint paper on Adult Census, then asks who paid. On Adult the constraint shrinks the approval pool by a fifth; on HMDA lending the same rule grows it.",
-      "foot": "ADULT POOL -20.5%, HMDA +4.3%, SAME RULE",
+      "desc": "Reproduces a fairness paper on Adult Census, then asks who paid. The constraint cuts approvals by a fifth on Adult but adds them on Mississippi mortgages: the population sets the direction.",
+      "foot": "ADULT -20.5%, MISSISSIPPI +4.3%, SAME RULE",
       "sprite": 14,
       "lang": "Python",
       "since": "2026",
-      "verified": true
+      "verified": true,
+      "checked": "2026-11-29T13:51:21+00:00"
     },
     {
       "no": "No.015",
@@ -254,19 +259,48 @@
       "tags": [
         "PLANTS"
       ],
-      "desc": "Tells you when a pot needs water by weighing it, not by a calendar. Fits a drying curve to kitchen-scale readings, robustly enough that one weighing with the saucer still on does not bend it.",
-      "foot": "ONE WET SAUCER MOVES THE FIT UNDER 10%",
+      "desc": "Tells you when a pot needs water by weighing it, not a calendar. Fits a drying curve to kitchen-scale readings, keeps one clock per shared pot, and scores itself against a calendar.",
+      "foot": "ONE BAD WEIGH-IN MOVES SLOPE UNDER 10%",
       "sprite": 17,
       "lang": "Kotlin",
       "since": "2026",
       "verified": false,
-      "checked": "2026-09-27T13:51:06+00:00"
+      "checked": "2026-11-29T13:51:21+00:00"
+    },
+    {
+      "no": "No.018",
+      "repo": "convertkit",
+      "tags": [
+        "TOOLS",
+        "WEB"
+      ],
+      "desc": "A local PDF, image and media converter with 25 tools. Drop files on a browser page and get results back. A FastAPI server drives qpdf, ffmpeg and LibreOffice. Nothing is uploaded.",
+      "foot": "LOCALHOST ONLY: NOTHING IS UPLOADED",
+      "sprite": 18,
+      "lang": "Python",
+      "since": "2026",
+      "verified": false,
+      "checked": "2026-11-29T13:51:21+00:00"
+    },
+    {
+      "no": "No.019",
+      "repo": "flightwall",
+      "tags": [
+        "TOOLS"
+      ],
+      "desc": "A Windows desktop wallpaper that maps the planes over your city, drawn in text. Written in C, built with Zig, fed by free ADS-B volunteer data. No hardware needed, no admin rights.",
+      "foot": "NO ADMIN, NO ACCOUNT, GPL-3.0 SOURCE",
+      "sprite": 19,
+      "lang": "C",
+      "since": "2026",
+      "verified": false,
+      "checked": "2026-11-29T13:51:21+00:00"
     }
   ],
   "party": [
     "ChessBot",
     "UkuleleTabsMaker",
-    "NashForge",
+    "NashForge-core",
     "DeepFakeDetector",
     "Luna",
     "NewsLetterScrapper"
@@ -282,15 +316,17 @@
     "who-pays-for-fairness",
     "BrassBot",
     "ConwayClock",
-    "ThirstTrap"
+    "ThirstTrap",
+    "convertkit",
+    "flightwall"
   ],
   "retired": [],
   "counts": {
-    "repos": 17,
-    "verified": 5,
-    "entries": 17,
-    "cards": 17,
+    "repos": 19,
+    "verified": 6,
+    "entries": 19,
+    "cards": 19,
     "party": 6,
-    "archive": 11
+    "archive": 13
   }
 }

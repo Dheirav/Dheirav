@@ -273,6 +273,49 @@ def potscale():
 SPRITES[17] = potscale
 
 
+def convert():
+    """convertkit: a page going in, an image coming out. Two small panels with
+    an arrow between them, because the tool's whole job is turning one kind of
+    file into another. The panels are kept narrow so the arrow survives the trip
+    down to 13x13 for the archive tile."""
+    g = blank()
+    box(g, 2, 5, 9, 20, 'P')            # the page going in
+    box(g, 7, 5, 9, 7, '.')             # folded corner, cut then filled
+    box(g, 7, 7, 9, 7, 'F'); box(g, 7, 5, 7, 7, 'F')
+    for y in (10, 13, 16): box(g, 3, y, 8, y, 'D')
+    box(g, 16, 5, 23, 20, 'I')          # the result, drawn as a picture frame
+    box(g, 17, 6, 22, 19, 'V')
+    disc(g, 19, 9, 1, 'P')              # sun
+    tri(g, 19, 13, 18, 1, 6, 'H')       # hill
+    box(g, 10, 12, 14, 13, 'A')         # arrow shaft
+    tri(g, 14, 9, 16, 1, 1, 'A')
+    for i in range(4): box(g, 14+i//2, 10+i, 14+i//2, 10+i, 'A'); box(g, 14+i//2, 15-i, 14+i//2, 15-i, 'A')
+    outline(g)
+    return g, {'P': '#F4F1E4', 'F': '#C9C4B0', 'D': '#6B7686', 'I': '#7E8570',
+               'V': '#4C5BA8', 'H': '#3F7A4E', 'A': '#E0873C', 'K': '#1E2230'}
+
+SPRITES[18] = convert
+
+def flightwall():
+    """flightwall: a screen with one plane on it. The app is a wallpaper, so
+    the screen is the object and the plane is the content. Seen from above,
+    swept wings, because a side-on plane is a blob at this size."""
+    g = blank()
+    box(g, 2, 3, 23, 18, 'B')           # bezel
+    box(g, 3, 4, 22, 17, 'S')           # sky
+    box(g, 11, 6, 13, 15, 'W')          # fuselage
+    disc(g, 12, 6, 1, 'W')              # nose
+    tri(g, 12, 9, 12, 3, 13, 'W')       # swept wings
+    tri(g, 12, 13, 15, 3, 7, 'W')       # tailplane
+    box(g, 5, 15, 8, 15, 'G'); box(g, 16, 14, 20, 14, 'G')   # land edge
+    box(g, 11, 19, 13, 21, 'B')         # stand
+    box(g, 8, 22, 17, 23, 'B')
+    outline(g)
+    return g, {'B': '#8A93A6', 'S': '#1E3556', 'W': '#F2F0E2', 'G': '#3F7A4E', 'K': '#1C2230'}
+
+SPRITES[19] = flightwall
+
+
 # ---------- generic fallback ----------
 def generic():
     """Used for a repo that has no sprite of its own yet. A sealed carton with a
