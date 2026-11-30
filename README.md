@@ -4,7 +4,7 @@
 
 <img alt="Archive — HelperBoi, Dedupe, Audio, LabEval, Attend, SaleSnipe, Carbon, Fairness, BrassBot, Conway, ThirstTrap, Convertkit, Flightwall" src="https://raw.githubusercontent.com/Dheirav/Dheirav/main/codex/archive.svg">
 
-<img alt="Source — Python 34%, C 24%, Kotlin 14%, TeX 9%, C++ 7%, JavaScript 7%, HTML 3%, Other 2%; 17 MB across 16 languages" src="https://raw.githubusercontent.com/Dheirav/Dheirav/main/codex/source.svg">
+<img alt="Source — Python 34%, C 24%, Kotlin 14%, TeX 9%, C++ 7%, JavaScript 7%, HTML 3%, Other 2%; 18 MB across 16 languages" src="https://raw.githubusercontent.com/Dheirav/Dheirav/main/codex/source.svg">
 
 <details>
 <summary><b>Full entries</b></summary>
