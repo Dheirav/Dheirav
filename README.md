@@ -1,10 +1,10 @@
-<img alt="ID card — Dheirav Prakash, Chennai India, 19 repos, 7 verified results" src="https://raw.githubusercontent.com/Dheirav/Dheirav/main/codex/trainer.svg">
+<img alt="ID card — Dheirav Prakash, Chennai India, 20 repos, 7 verified results" src="https://raw.githubusercontent.com/Dheirav/Dheirav/main/codex/trainer.svg">
 
 <img alt="Codex index — 001 ChessBot (Search/Engine, C++, since 2025); 002 UkuleleTabsMaker (Vision/Music, Python, since 2026); 003 NashForge-core (Solver/Research, Python, since 2026); 004 DeepFakeDetector (Forensics/Vision, Python, since 2026); 005 Luna (Offline/Mobile, Kotlin, since 2026); 006 NewsLetterScrapper (Pipeline/LLM, Python, since 2026)" src="https://raw.githubusercontent.com/Dheirav/Dheirav/main/codex/index.svg">
 
-<img alt="Archive — HelperBoi, Dedupe, Audio, LabEval, Attend, SaleSnipe, Carbon, Fairness, BrassBot, Conway, ThirstTrap, Convertkit, Flightwall" src="https://raw.githubusercontent.com/Dheirav/Dheirav/main/codex/archive.svg">
+<img alt="Archive — HelperBoi, Dedupe, Audio, LabEval, Attend, SaleSnipe, Carbon, Fairness, BrassBot, Conway, ThirstTrap, Convertkit, Flightwall, Dheirav.gi" src="https://raw.githubusercontent.com/Dheirav/Dheirav/main/codex/archive.svg">
 
-<img alt="Source — Python 34%, C 24%, Kotlin 14%, TeX 9%, C++ 7%, JavaScript 7%, HTML 3%, Other 2%; 18 MB across 16 languages" src="https://raw.githubusercontent.com/Dheirav/Dheirav/main/codex/source.svg">
+<img alt="Source — Python 33%, C 23%, Kotlin 13%, JavaScript 8%, TeX 8%, C++ 7%, HTML 3%, CSS 2%, Other 3%; 18 MB across 16 languages" src="https://raw.githubusercontent.com/Dheirav/Dheirav/main/codex/source.svg">
 
 <details>
 <summary><b>Full entries</b></summary>
@@ -45,7 +45,8 @@
 <a href="https://github.com/Dheirav/ConwayClock">ConwayClock</a> ·
 <a href="https://github.com/Dheirav/ThirstTrap">ThirstTrap</a> ·
 <a href="https://github.com/Dheirav/convertkit">convertkit</a> ·
-<a href="https://github.com/Dheirav/flightwall">flightwall</a>
+<a href="https://github.com/Dheirav/flightwall">flightwall</a> ·
+<a href="https://github.com/Dheirav/Dheirav.github.io">Dheirav.github.io</a>
 </sub>
 
 ---
