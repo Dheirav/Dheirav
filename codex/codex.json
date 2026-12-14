@@ -17,7 +17,8 @@
     "ThirstTrap": "ThirstTrap",
     "convertkit": "Convertkit",
     "flightwall": "Flightwall",
-    "Dheirav.github.io": "Dheirav.gi"
+    "Dheirav.github.io": "Dheirav.gi",
+    "OnitamaBot": "OnitamaBot"
   },
   "dex": [
     {
@@ -307,6 +308,17 @@
       "lang": "JavaScript",
       "since": "2026",
       "verified": false
+    },
+    {
+      "no": "No.021",
+      "repo": "OnitamaBot",
+      "tags": [],
+      "desc": "",
+      "foot": "",
+      "sprite": 0,
+      "lang": "Python",
+      "since": "2026",
+      "verified": false
     }
   ],
   "party": [
@@ -331,15 +343,16 @@
     "ThirstTrap",
     "convertkit",
     "flightwall",
-    "Dheirav.github.io"
+    "Dheirav.github.io",
+    "OnitamaBot"
   ],
   "retired": [],
   "counts": {
-    "repos": 20,
+    "repos": 21,
     "verified": 7,
-    "entries": 20,
+    "entries": 21,
     "cards": 19,
     "party": 6,
-    "archive": 14
+    "archive": 15
   }
 }
