@@ -18,7 +18,8 @@
     "convertkit": "Convertkit",
     "flightwall": "Flightwall",
     "Dheirav.github.io": "Dheirav.gi",
-    "OnitamaBot": "OnitamaBot"
+    "OnitamaBot": "OnitamaBot",
+    "gre-sim": "GreSim"
   },
   "dex": [
     {
@@ -319,6 +320,17 @@
       "lang": "Python",
       "since": "2026",
       "verified": false
+    },
+    {
+      "no": "No.022",
+      "repo": "gre-sim",
+      "tags": [],
+      "desc": "",
+      "foot": "",
+      "sprite": 0,
+      "lang": "JavaScript",
+      "since": "2026",
+      "verified": false
     }
   ],
   "party": [
@@ -344,15 +356,16 @@
     "convertkit",
     "flightwall",
     "Dheirav.github.io",
-    "OnitamaBot"
+    "OnitamaBot",
+    "gre-sim"
   ],
   "retired": [],
   "counts": {
-    "repos": 21,
+    "repos": 22,
     "verified": 7,
-    "entries": 21,
+    "entries": 22,
     "cards": 19,
     "party": 6,
-    "archive": 15
+    "archive": 16
   }
 }
